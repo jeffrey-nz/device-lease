@@ -1,0 +1,36 @@
+{
+  "name": "device-lease",
+  "version": "1.0.0",
+  "description": "An expiring lease file for one shared device, browser, port or GPU between several scripts or AI agents on one machine: take it before you drive, renew while you work, and a dead process cannot strand it.",
+  "type": "module",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "bin": {
+    "device-lease": "bin/device-lease.js"
+  },
+  "files": ["index.js", "index.d.ts", "bin", "README.md", "LICENSE"],
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": ["lease", "lock", "lockfile", "mutex", "ttl", "device", "adb", "browser", "gpu", "automation", "agents", "cli"],
+  "author": "Jeffrey Dick",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jeffrey-nz/device-lease.git"
+  },
+  "homepage": "https://github.com/jeffrey-nz/device-lease#readme",
+  "bugs": {
+    "url": "https://github.com/jeffrey-nz/device-lease/issues"
+  }
+}
