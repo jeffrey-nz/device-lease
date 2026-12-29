@@ -21,7 +21,7 @@ No dependencies. Node 18+. Windows, macOS and Linux.
 ## Quick start
 
 ```
-npm install device-lease
+npm install github:jeffrey-nz/device-lease
 ```
 
 From a shell (or from an agent that can run commands):
